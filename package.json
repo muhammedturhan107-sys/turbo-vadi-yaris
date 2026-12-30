@@ -1,0 +1,13 @@
+{
+  "name": "turbo-vadi-yaris",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Turbo Vadi Yarış oyunu sunucusu",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
